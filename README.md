@@ -1,1 +1,1 @@
-Statistical testing for the paper "Impact of Different Failures on a Robot’s Perceived Reliability," accepted to ICRA 2026.
+Statistical testing for the paper "Impact of Different Failures on a Robot’s Perceived Reliability," accepted to ICRA 2026. We cannot share the user data due to our data management plan, but the analysis code is in 'anova_testing.r' and the test output is in 'anova_output_2.txt'
